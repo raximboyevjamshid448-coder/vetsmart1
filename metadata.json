@@ -1,0 +1,8 @@
+{
+  "name": "VetSmart AI",
+  "description": "Sun'iy intellektga asoslangan veterinariya diagnostikasi va chorva boshqaruvi super-ilovasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
